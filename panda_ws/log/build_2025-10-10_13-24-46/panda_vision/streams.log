@@ -1,0 +1,21 @@
+[4.523s] Invoking command in '/home/jayanth/panda_ws/src/panda_vision': PYTHONPATH=/home/jayanth/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jayanth/panda_ws/install/panda_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/panda_vision build --build-base /home/jayanth/panda_ws/build/panda_vision/build install --record /home/jayanth/panda_ws/build/panda_vision/install.log --single-version-externally-managed install_data
+[6.008s] running egg_info
+[6.016s] writing ../../build/panda_vision/panda_vision.egg-info/PKG-INFO
+[6.017s] writing dependency_links to ../../build/panda_vision/panda_vision.egg-info/dependency_links.txt
+[6.018s] writing entry points to ../../build/panda_vision/panda_vision.egg-info/entry_points.txt
+[6.018s] writing requirements to ../../build/panda_vision/panda_vision.egg-info/requires.txt
+[6.020s] writing top-level names to ../../build/panda_vision/panda_vision.egg-info/top_level.txt
+[6.032s] reading manifest file '../../build/panda_vision/panda_vision.egg-info/SOURCES.txt'
+[6.033s] writing manifest file '../../build/panda_vision/panda_vision.egg-info/SOURCES.txt'
+[6.034s] running build
+[6.034s] running build_py
+[6.042s] running install
+[6.042s] running install_lib
+[6.042s] running install_data
+[6.042s] running install_egg_info
+[6.049s] removing '/home/jayanth/panda_ws/install/panda_vision/lib/python3.10/site-packages/panda_vision-0.0.0-py3.10.egg-info' (and everything under it)
+[6.054s] Copying ../../build/panda_vision/panda_vision.egg-info to /home/jayanth/panda_ws/install/panda_vision/lib/python3.10/site-packages/panda_vision-0.0.0-py3.10.egg-info
+[6.059s] running install_scripts
+[6.140s] Installing color_detector script to /home/jayanth/panda_ws/install/panda_vision/lib/panda_vision
+[6.142s] writing list of installed files to '/home/jayanth/panda_ws/build/panda_vision/install.log'
+[6.255s] Invoked command in '/home/jayanth/panda_ws/src/panda_vision' returned '0': PYTHONPATH=/home/jayanth/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jayanth/panda_ws/install/panda_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/panda_vision build --build-base /home/jayanth/panda_ws/build/panda_vision/build install --record /home/jayanth/panda_ws/build/panda_vision/install.log --single-version-externally-managed install_data

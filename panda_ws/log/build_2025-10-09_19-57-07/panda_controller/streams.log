@@ -1,0 +1,45 @@
+[0.045s] Invoking command in '/home/jayanth/panda_ws/build/panda_controller': AMENT_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/opt/ros/humble /usr/bin/cmake --build /home/jayanth/panda_ws/build/panda_controller -- -j4 -l4
+[0.329s] Built target ament_cmake_python_copy_panda_controller
+[1.511s] running egg_info
+[1.512s] writing panda_controller.egg-info/PKG-INFO
+[1.512s] writing dependency_links to panda_controller.egg-info/dependency_links.txt
+[1.512s] writing top-level names to panda_controller.egg-info/top_level.txt
+[1.519s] reading manifest file 'panda_controller.egg-info/SOURCES.txt'
+[1.519s] writing manifest file 'panda_controller.egg-info/SOURCES.txt'
+[1.668s] Built target ament_cmake_python_build_panda_controller_egg
+[1.723s] Invoked command in '/home/jayanth/panda_ws/build/panda_controller' returned '0': AMENT_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/opt/ros/humble /usr/bin/cmake --build /home/jayanth/panda_ws/build/panda_controller -- -j4 -l4
+[1.724s] Invoking command in '/home/jayanth/panda_ws/build/panda_controller': AMENT_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/opt/ros/humble /usr/bin/cmake --install /home/jayanth/panda_ws/build/panda_controller
+[1.771s] -- Install configuration: ""
+[1.772s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller//launch
+[1.772s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller//launch/slider_controller.launch.py
+[1.772s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller//launch/panda_controller.launch.py
+[1.772s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller//config
+[1.773s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller//config/panda_controllers.yaml
+[1.773s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/pythonpath.sh
+[1.773s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/pythonpath.dsv
+[1.773s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller-0.0.0-py3.10.egg-info
+[1.773s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller-0.0.0-py3.10.egg-info/dependency_links.txt
+[1.778s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller-0.0.0-py3.10.egg-info/top_level.txt
+[1.779s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller-0.0.0-py3.10.egg-info/PKG-INFO
+[1.779s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller-0.0.0-py3.10.egg-info/SOURCES.txt
+[1.780s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller
+[1.780s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller/__init__.py
+[1.780s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller/slider_controller.py
+[1.923s] Listing '/home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller'...
+[1.937s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/lib/panda_controller/slider_controller.py
+[1.938s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/ament_index/resource_index/package_run_dependencies/panda_controller
+[1.938s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/ament_index/resource_index/parent_prefix_path/panda_controller
+[1.939s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/ament_prefix_path.sh
+[1.945s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/ament_prefix_path.dsv
+[1.945s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/path.sh
+[1.945s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/path.dsv
+[1.945s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/local_setup.bash
+[1.949s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/local_setup.sh
+[1.949s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/local_setup.zsh
+[1.949s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/local_setup.dsv
+[1.950s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.dsv
+[1.950s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/ament_index/resource_index/packages/panda_controller
+[1.950s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/cmake/panda_controllerConfig.cmake
+[1.950s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/cmake/panda_controllerConfig-version.cmake
+[1.950s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.xml
+[1.956s] Invoked command in '/home/jayanth/panda_ws/build/panda_controller' returned '0': AMENT_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/opt/ros/humble /usr/bin/cmake --install /home/jayanth/panda_ws/build/panda_controller

@@ -1,0 +1,315 @@
+[0.123s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.123s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x74d76da671f0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x74d76dba80d0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x74d76dba80d0>>, mixin_verb=('build',))
+[0.335s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.335s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.335s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.335s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.335s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.335s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.336s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jayanth/panda_ws'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_controller) by extension 'ignore'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_controller) by extension 'ignore_ament_install'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_controller) by extensions ['colcon_pkg']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_controller) by extension 'colcon_pkg'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_controller) by extensions ['colcon_meta']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_controller) by extension 'colcon_meta'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_controller) by extensions ['ros']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_controller) by extension 'ros'
+[0.364s] DEBUG:colcon.colcon_core.package_identification:Package 'src/panda_controller' with type 'ros.ament_cmake' and name 'panda_controller'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_description) by extensions ['ignore', 'ignore_ament_install']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_description) by extension 'ignore'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_description) by extension 'ignore_ament_install'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_description) by extensions ['colcon_pkg']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_description) by extension 'colcon_pkg'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_description) by extensions ['colcon_meta']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_description) by extension 'colcon_meta'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_description) by extensions ['ros']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_description) by extension 'ros'
+[0.367s] DEBUG:colcon.colcon_core.package_identification:Package 'src/panda_description' with type 'ros.ament_cmake' and name 'panda_description'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_moveit) by extension 'ignore'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_moveit) by extension 'ignore_ament_install'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_moveit) by extensions ['colcon_pkg']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_moveit) by extension 'colcon_pkg'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_moveit) by extensions ['colcon_meta']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_moveit) by extension 'colcon_meta'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_moveit) by extensions ['ros']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_moveit) by extension 'ros'
+[0.369s] DEBUG:colcon.colcon_core.package_identification:Package 'src/panda_moveit' with type 'ros.ament_cmake' and name 'panda_moveit'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_vision) by extension 'ignore'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_vision) by extension 'ignore_ament_install'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_vision) by extensions ['colcon_pkg']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_vision) by extension 'colcon_pkg'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_vision) by extensions ['colcon_meta']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_vision) by extension 'colcon_meta'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_vision) by extensions ['ros']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/panda_vision) by extension 'ros'
+[0.370s] DEBUG:colcon.colcon_core.package_identification:Package 'src/panda_vision' with type 'ros.ament_python' and name 'panda_vision'
+[0.370s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.371s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.371s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.371s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.371s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.393s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.393s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.395s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/jayanth/panda_ws/install
+[0.398s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 448 installed packages in /opt/ros/humble
+[0.401s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_target' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.464s] DEBUG:colcon.colcon_core.verb:Building package 'panda_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jayanth/panda_ws/build/panda_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jayanth/panda_ws/install/panda_description', 'merge_install': False, 'path': '/home/jayanth/panda_ws/src/panda_description', 'symlink_install': False, 'test_result_base': None}
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_args' from command line to 'None'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_target' from command line to 'None'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_clean_cache' from command line to 'False'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_clean_first' from command line to 'False'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_force_configure' from command line to 'False'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'ament_cmake_args' from command line to 'None'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'catkin_cmake_args' from command line to 'None'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.465s] DEBUG:colcon.colcon_core.verb:Building package 'panda_vision' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jayanth/panda_ws/build/panda_vision', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jayanth/panda_ws/install/panda_vision', 'merge_install': False, 'path': '/home/jayanth/panda_ws/src/panda_vision', 'symlink_install': False, 'test_result_base': None}
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_args' from command line to 'None'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_target' from command line to 'None'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.465s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.466s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.466s] DEBUG:colcon.colcon_core.verb:Building package 'panda_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jayanth/panda_ws/build/panda_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jayanth/panda_ws/install/panda_controller', 'merge_install': False, 'path': '/home/jayanth/panda_ws/src/panda_controller', 'symlink_install': False, 'test_result_base': None}
+[0.466s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_args' from command line to 'None'
+[0.466s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_target' from command line to 'None'
+[0.466s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.466s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_clean_cache' from command line to 'False'
+[0.466s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_clean_first' from command line to 'False'
+[0.466s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_force_configure' from command line to 'False'
+[0.466s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'ament_cmake_args' from command line to 'None'
+[0.466s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'catkin_cmake_args' from command line to 'None'
+[0.466s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.466s] DEBUG:colcon.colcon_core.verb:Building package 'panda_moveit' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jayanth/panda_ws/build/panda_moveit', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jayanth/panda_ws/install/panda_moveit', 'merge_install': False, 'path': '/home/jayanth/panda_ws/src/panda_moveit', 'symlink_install': False, 'test_result_base': None}
+[0.466s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.467s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.468s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jayanth/panda_ws/src/panda_description' with build type 'ament_cmake'
+[0.468s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jayanth/panda_ws/src/panda_description'
+[0.470s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.471s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.471s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.475s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jayanth/panda_ws/src/panda_vision' with build type 'ament_python'
+[0.476s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_vision', 'ament_prefix_path')
+[0.476s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_vision/share/panda_vision/hook/ament_prefix_path.ps1'
+[0.477s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jayanth/panda_ws/install/panda_vision/share/panda_vision/hook/ament_prefix_path.dsv'
+[0.478s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_vision/share/panda_vision/hook/ament_prefix_path.sh'
+[0.479s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.479s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.490s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jayanth/panda_ws/build/panda_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --build /home/jayanth/panda_ws/build/panda_description -- -j4 -l4
+[0.845s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jayanth/panda_ws/src/panda_vision'
+[0.846s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.846s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.853s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jayanth/panda_ws/build/panda_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --build /home/jayanth/panda_ws/build/panda_description -- -j4 -l4
+[0.864s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jayanth/panda_ws/build/panda_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --install /home/jayanth/panda_ws/build/panda_description
+[0.880s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_description)
+[0.888s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jayanth/panda_ws/build/panda_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --install /home/jayanth/panda_ws/build/panda_description
+[0.891s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description' for CMake module files
+[0.891s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description' for CMake config files
+[0.892s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_description', 'cmake_prefix_path')
+[0.892s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.ps1'
+[0.893s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jayanth/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.dsv'
+[0.893s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.sh'
+[0.894s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description/bin'
+[0.895s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description/lib/pkgconfig/panda_description.pc'
+[0.895s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description/lib/python3.10/site-packages'
+[0.895s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description/bin'
+[0.896s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_description/share/panda_description/package.ps1'
+[0.897s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jayanth/panda_ws/install/panda_description/share/panda_description/package.dsv'
+[0.898s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_description/share/panda_description/package.sh'
+[0.899s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_description/share/panda_description/package.bash'
+[0.900s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_description/share/panda_description/package.zsh'
+[0.901s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jayanth/panda_ws/install/panda_description/share/colcon-core/packages/panda_description)
+[0.902s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_description)
+[0.902s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description' for CMake module files
+[0.903s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description' for CMake config files
+[0.903s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_description', 'cmake_prefix_path')
+[0.903s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.ps1'
+[0.904s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jayanth/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.dsv'
+[0.904s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.sh'
+[0.905s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description/bin'
+[0.905s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description/lib/pkgconfig/panda_description.pc'
+[0.905s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description/lib/python3.10/site-packages'
+[0.906s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_description/bin'
+[0.906s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_description/share/panda_description/package.ps1'
+[0.907s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jayanth/panda_ws/install/panda_description/share/panda_description/package.dsv'
+[0.907s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_description/share/panda_description/package.sh'
+[0.908s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_description/share/panda_description/package.bash'
+[0.908s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_description/share/panda_description/package.zsh'
+[0.909s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jayanth/panda_ws/install/panda_description/share/colcon-core/packages/panda_description)
+[0.909s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jayanth/panda_ws/src/panda_controller' with build type 'ament_cmake'
+[0.910s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jayanth/panda_ws/src/panda_controller'
+[0.910s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.910s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.917s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jayanth/panda_ws/src/panda_moveit' with build type 'ament_cmake'
+[0.917s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jayanth/panda_ws/src/panda_moveit'
+[0.918s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.918s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.939s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jayanth/panda_ws/build/panda_controller': CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/home/jayanth/panda_ws/install/panda_moveit:/home/jayanth/panda_ws/install/panda_controller:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --build /home/jayanth/panda_ws/build/panda_controller -- -j4 -l4
+[0.940s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jayanth/panda_ws/build/panda_moveit': CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/home/jayanth/panda_ws/install/panda_moveit:/home/jayanth/panda_ws/install/panda_controller:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --build /home/jayanth/panda_ws/build/panda_moveit -- -j4 -l4
+[0.990s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jayanth/panda_ws/build/panda_moveit' returned '0': CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/home/jayanth/panda_ws/install/panda_moveit:/home/jayanth/panda_ws/install/panda_controller:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --build /home/jayanth/panda_ws/build/panda_moveit -- -j4 -l4
+[0.991s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jayanth/panda_ws/build/panda_moveit': CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/home/jayanth/panda_ws/install/panda_moveit:/home/jayanth/panda_ws/install/panda_controller:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --install /home/jayanth/panda_ws/build/panda_moveit
+[1.011s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_moveit)
+[1.012s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit' for CMake module files
+[1.014s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit' for CMake config files
+[1.014s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_moveit', 'cmake_prefix_path')
+[1.015s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.ps1'
+[1.016s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jayanth/panda_ws/build/panda_moveit' returned '0': CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/home/jayanth/panda_ws/install/panda_moveit:/home/jayanth/panda_ws/install/panda_controller:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --install /home/jayanth/panda_ws/build/panda_moveit
+[1.017s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.dsv'
+[1.017s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.sh'
+[1.019s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit/bin'
+[1.019s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit/lib/pkgconfig/panda_moveit.pc'
+[1.019s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit/lib/python3.10/site-packages'
+[1.020s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit/bin'
+[1.020s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/package.ps1'
+[1.021s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/package.dsv'
+[1.022s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/package.sh'
+[1.023s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/package.bash'
+[1.024s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/package.zsh'
+[1.025s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jayanth/panda_ws/install/panda_moveit/share/colcon-core/packages/panda_moveit)
+[1.026s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_moveit)
+[1.027s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit' for CMake module files
+[1.028s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit' for CMake config files
+[1.029s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_moveit', 'cmake_prefix_path')
+[1.030s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.ps1'
+[1.031s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.dsv'
+[1.031s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.sh'
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit/bin'
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit/lib/pkgconfig/panda_moveit.pc'
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit/lib/python3.10/site-packages'
+[1.034s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_moveit/bin'
+[1.035s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/package.ps1'
+[1.036s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/package.dsv'
+[1.037s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/package.sh'
+[1.038s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/package.bash'
+[1.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_moveit/share/panda_moveit/package.zsh'
+[1.040s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jayanth/panda_ws/install/panda_moveit/share/colcon-core/packages/panda_moveit)
+[1.426s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jayanth/panda_ws/src/panda_vision': PYTHONPATH=/home/jayanth/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jayanth/panda_ws/install/panda_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/panda_vision build --build-base /home/jayanth/panda_ws/build/panda_vision/build install --record /home/jayanth/panda_ws/build/panda_vision/install.log --single-version-externally-managed install_data
+[1.443s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jayanth/panda_ws/build/panda_controller' returned '0': CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/home/jayanth/panda_ws/install/panda_moveit:/home/jayanth/panda_ws/install/panda_controller:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --build /home/jayanth/panda_ws/build/panda_controller -- -j4 -l4
+[1.445s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jayanth/panda_ws/build/panda_controller': CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/home/jayanth/panda_ws/install/panda_moveit:/home/jayanth/panda_ws/install/panda_controller:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --install /home/jayanth/panda_ws/build/panda_controller
+[1.510s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_controller)
+[1.511s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller' for CMake module files
+[1.512s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jayanth/panda_ws/build/panda_controller' returned '0': CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/home/jayanth/panda_ws/install/panda_moveit:/home/jayanth/panda_ws/install/panda_controller:/home/jayanth/panda_ws/install/panda_vision:/opt/ros/humble /usr/bin/cmake --install /home/jayanth/panda_ws/build/panda_controller
+[1.512s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller' for CMake config files
+[1.513s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_controller', 'cmake_prefix_path')
+[1.513s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.ps1'
+[1.514s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.dsv'
+[1.515s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.sh'
+[1.516s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller/lib'
+[1.516s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller/bin'
+[1.516s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller/lib/pkgconfig/panda_controller.pc'
+[1.517s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller/lib/python3.10/site-packages'
+[1.517s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller/bin'
+[1.518s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.ps1'
+[1.518s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.dsv'
+[1.519s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.sh'
+[1.519s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.bash'
+[1.520s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.zsh'
+[1.520s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jayanth/panda_ws/install/panda_controller/share/colcon-core/packages/panda_controller)
+[1.521s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_controller)
+[1.521s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller' for CMake module files
+[1.522s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller' for CMake config files
+[1.522s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_controller', 'cmake_prefix_path')
+[1.523s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.ps1'
+[1.523s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.dsv'
+[1.524s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.sh'
+[1.524s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller/lib'
+[1.525s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller/bin'
+[1.525s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller/lib/pkgconfig/panda_controller.pc'
+[1.525s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller/lib/python3.10/site-packages'
+[1.525s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_controller/bin'
+[1.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.ps1'
+[1.526s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.dsv'
+[1.527s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.sh'
+[1.528s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.bash'
+[1.528s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.zsh'
+[1.529s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jayanth/panda_ws/install/panda_controller/share/colcon-core/packages/panda_controller)
+[1.915s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_vision' for CMake module files
+[1.916s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_vision' for CMake config files
+[1.917s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jayanth/panda_ws/src/panda_vision' returned '0': PYTHONPATH=/home/jayanth/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jayanth/panda_ws/install/panda_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/panda_vision build --build-base /home/jayanth/panda_ws/build/panda_vision/build install --record /home/jayanth/panda_ws/build/panda_vision/install.log --single-version-externally-managed install_data
+[1.919s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_vision/lib'
+[1.919s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_vision/bin'
+[1.919s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_vision/lib/pkgconfig/panda_vision.pc'
+[1.919s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_vision/lib/python3.10/site-packages'
+[1.920s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_vision', 'pythonpath')
+[1.920s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_vision/share/panda_vision/hook/pythonpath.ps1'
+[1.921s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jayanth/panda_ws/install/panda_vision/share/panda_vision/hook/pythonpath.dsv'
+[1.922s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jayanth/panda_ws/install/panda_vision/share/panda_vision/hook/pythonpath.sh'
+[1.924s] Level 1:colcon.colcon_core.environment:checking '/home/jayanth/panda_ws/install/panda_vision/bin'
+[1.924s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_vision)
+[1.925s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_vision/share/panda_vision/package.ps1'
+[1.926s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jayanth/panda_ws/install/panda_vision/share/panda_vision/package.dsv'
+[1.927s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_vision/share/panda_vision/package.sh'
+[1.928s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_vision/share/panda_vision/package.bash'
+[1.930s] INFO:colcon.colcon_core.shell:Creating package script '/home/jayanth/panda_ws/install/panda_vision/share/panda_vision/package.zsh'
+[1.931s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jayanth/panda_ws/install/panda_vision/share/colcon-core/packages/panda_vision)
+[1.932s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.932s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.932s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.932s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.946s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.947s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.947s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.975s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.976s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jayanth/panda_ws/install/local_setup.ps1'
+[1.978s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jayanth/panda_ws/install/_local_setup_util_ps1.py'
+[1.981s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jayanth/panda_ws/install/setup.ps1'
+[1.985s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jayanth/panda_ws/install/local_setup.sh'
+[1.988s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jayanth/panda_ws/install/_local_setup_util_sh.py'
+[1.989s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jayanth/panda_ws/install/setup.sh'
+[1.992s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jayanth/panda_ws/install/local_setup.bash'
+[1.993s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jayanth/panda_ws/install/setup.bash'
+[1.995s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jayanth/panda_ws/install/local_setup.zsh'
+[1.997s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jayanth/panda_ws/install/setup.zsh'

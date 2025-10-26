@@ -1,0 +1,73 @@
+[0.080s] Invoking command in '/home/jayanth/panda_ws/build/panda_controller': AMENT_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/opt/ros/humble /usr/bin/cmake --build /home/jayanth/panda_ws/build/panda_controller -- -j4 -l4
+[0.187s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.086s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[1.086s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.315s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.329s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.379s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.450s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.555s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.955s] -- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)
+[2.121s] -- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+[2.478s] -- Found controller_manager: 2.52.0 (/opt/ros/humble/share/controller_manager/cmake)
+[2.924s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.930s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.067s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[3.151s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[3.270s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[3.312s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[3.402s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.981s] -- Found joint_trajectory_controller: 2.50.0 (/opt/ros/humble/share/joint_trajectory_controller/cmake)
+[4.286s] -- Found joint_state_broadcaster: 2.50.0 (/opt/ros/humble/share/joint_state_broadcaster/cmake)
+[4.823s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.332s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.336s] -- Added test 'lint_cmake' to check CMake code style
+[5.340s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.350s] -- Added test 'xmllint' to check XML markup files
+[5.355s] -- Configuring done
+[5.402s] -- Generating done
+[5.444s] -- Build files have been written to: /home/jayanth/panda_ws/build/panda_controller
+[5.682s] Built target ament_cmake_python_copy_panda_controller
+[6.836s] running egg_info
+[6.838s] writing panda_controller.egg-info/PKG-INFO
+[6.838s] writing dependency_links to panda_controller.egg-info/dependency_links.txt
+[6.839s] writing top-level names to panda_controller.egg-info/top_level.txt
+[6.846s] reading manifest file 'panda_controller.egg-info/SOURCES.txt'
+[6.846s] writing manifest file 'panda_controller.egg-info/SOURCES.txt'
+[6.989s] Built target ament_cmake_python_build_panda_controller_egg
+[7.030s] Invoked command in '/home/jayanth/panda_ws/build/panda_controller' returned '0': AMENT_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/opt/ros/humble /usr/bin/cmake --build /home/jayanth/panda_ws/build/panda_controller -- -j4 -l4
+[7.037s] Invoking command in '/home/jayanth/panda_ws/build/panda_controller': AMENT_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/opt/ros/humble /usr/bin/cmake --install /home/jayanth/panda_ws/build/panda_controller
+[7.059s] -- Install configuration: ""
+[7.059s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller//launch
+[7.063s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller//launch/slider_controller.launch.py
+[7.064s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller//launch/panda_controller.launch.py
+[7.064s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller//config
+[7.064s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller//config/panda_controllers.yaml
+[7.064s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/pythonpath.sh
+[7.064s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/pythonpath.dsv
+[7.077s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller-0.0.0-py3.10.egg-info
+[7.077s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller-0.0.0-py3.10.egg-info/dependency_links.txt
+[7.077s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller-0.0.0-py3.10.egg-info/top_level.txt
+[7.077s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller-0.0.0-py3.10.egg-info/PKG-INFO
+[7.077s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller-0.0.0-py3.10.egg-info/SOURCES.txt
+[7.077s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller
+[7.077s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller/__init__.py
+[7.078s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller/slider_controller.py
+[7.227s] Listing '/home/jayanth/panda_ws/install/panda_controller/local/lib/python3.10/dist-packages/panda_controller'...
+[7.260s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/lib/panda_controller/slider_controller.py
+[7.260s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/ament_index/resource_index/package_run_dependencies/panda_controller
+[7.260s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/ament_index/resource_index/parent_prefix_path/panda_controller
+[7.260s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/ament_prefix_path.sh
+[7.263s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/ament_prefix_path.dsv
+[7.264s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/path.sh
+[7.264s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/environment/path.dsv
+[7.264s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/local_setup.bash
+[7.264s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/local_setup.sh
+[7.264s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/local_setup.zsh
+[7.264s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/local_setup.dsv
+[7.265s] -- Installing: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.dsv
+[7.265s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/ament_index/resource_index/packages/panda_controller
+[7.265s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/cmake/panda_controllerConfig.cmake
+[7.265s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/cmake/panda_controllerConfig-version.cmake
+[7.268s] -- Up-to-date: /home/jayanth/panda_ws/install/panda_controller/share/panda_controller/package.xml
+[7.272s] Invoked command in '/home/jayanth/panda_ws/build/panda_controller' returned '0': AMENT_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jayanth/panda_ws/install/panda_description:/opt/ros/humble /usr/bin/cmake --install /home/jayanth/panda_ws/build/panda_controller
